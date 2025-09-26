@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <h1>Registration Form</h1>
+    <form onsubmit="handleSubmit(event)">
+      <!-- Fullname -->
+      <label for="Fullname"
+        >Fullname :
+        <input
+          id="Fullname"
+          type="text"
+          autocapitalize="15"
+          required
+          placeholder="Enter your name"
+          name="Fullname"
+        />
+      </label>
+      <div>
+      </div>
+      <br /><br />
+      <!-- Date of Birth -->
+      <label for="date of birth">
+        Date Of Birth :
+        <input type="date" name="date" id="bday" />
+      </label>
+      <br /><br />
+      <!-- gender -->
+      <label for="gender" class="gender">
+        Gender :
+        <input type="radio" name="gender" value="male"  id="gender"/>Male
+      </label>
+      <label for="gender">
+        <input type="radio" name="gender" value="female" />Female
+      </label>
+      <label for="gender">
+        <input type="radio" name="gender" value="other" />Other </label
+      > 
+      <br /><br />
+      <!-- mobile number -->
+      <label for="mobile number">
+        Mobile Number :
+        <input
+          type="number"
+          pattern="0-9"
+          title="enter only 0 to 9 number"
+          name="number" id="mobilenumber"
+        /> </label
+      ><br /><br />
+      <!-- email -->
+      <label for="email"
+        >Email :
+        <input type="email" placeholder="abc@xyzz.com" name="email"  id="email"> </label
+      ><br /><br />
+      <!-- address  -->
+      <label for="address"
+        >Address :
+        <textarea name="address" id="address" name="address"> </textarea></label
+      > <br /><br />
+      <!-- pincode -->
+      <label for="pincode"
+        >Pincode :
+        <input
+          type="text"
+          pattern="{6}"
+          title="enter only six number."
+          name="pincode" id="pincode"
+        /> </label
+      ><br /><br />
+      <!-- city -->
+      <label for="city">City :</label>
+      <select name="city" id="city">
+        <option value="Pune">Pune</option>
+        <option value="nagpur">Nagpur</option>
+        <option value="Amravati">Amravati</option>
+        <option value="sambhajinagar">Sambhaji Nagar</option>
+        <option value="Akola">Akola</option>
+        <option value="washim">Washim</option></select
+      ><br /><br />
+      <!-- state -->
+      <label for="state">State :</label>
+      <select name="state" id="state">
+        <option value="maharashtra">Maharashtra</option>
+        <option value="assam">Aassam</option>
+        <option value="arunachal pradesh">Arunachal Pradesh</option>
+        <option value="Gujrat">Gujrat</option>
+        <option value="hariyana">Hariyana</option>
+        <option value="bihar">Bihar</option></select
+      ><br /><br />
+      <!-- checkbox -->
+      <input type="checkbox" />
+      <label for="checkbox">Agree to All Term and Condation </label><br /><br />
+      <!-- buttons -->
+      <input type="submit" value="submit" />
+      <input type="reset" />
+    </form>
+    <h1>Entered Information</h1>
+              <p id="name-data">FullName:</p>
+              <p id="birthday">Date of Birth:</p>
+              <p id="user-gender">User Gender:</p>
+              <p id="user-number">User Mobile Number :</p>
+              <p id="user-email">User Email:</p>
+              <p id="user-address">User Address :</p>
+              <p id="user-pincode">User Pincode:</p>
+              <p id="user-city">User City:</p>
+              <p id="user-state">User State:</p>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

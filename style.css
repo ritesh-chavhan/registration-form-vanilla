@@ -1,0 +1,116 @@
+/* General body styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #14e4a267;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 20px;
+}
+
+/* Form container */
+form {
+  max-width: 650px;
+  margin: 0 auto;
+  background-color:ghostwhite;
+  padding: 25px 30px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+ 
+}
+
+/* Labels and inputs */
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+input[type="tel"],
+textarea,
+select {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* Input focus effect */
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+}
+
+/* Radio buttons and checkboxes inline */
+.gender input,
+input[type="checkbox"] {
+  width: auto;
+  margin-right: 5px;
+}
+
+/* Buttons */
+input[type="submit"],
+input[type="reset"] {
+  padding: 10px 20px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  /* transition: 0.3s; */
+}
+
+input[type="submit"] {
+  background-color: #2563eb;
+  color: white;
+}
+
+input[type="submit"]:hover {
+  background-color: #1e40af;
+}
+
+input[type="reset"] {
+  background-color: #e5e7eb;
+  color: #333;
+}
+
+input[type="reset"]:hover {
+  background-color: #d1d5db;
+}
+
+/* Entered Information section */
+#name-data,
+#birthday,
+#user-gender,
+#user-number,
+#user-email,
+#user-address,
+#user-pincode,
+#user-city,
+#user-state {
+  max-width: 600px;
+  margin: 10px auto;
+  background-color: #e0f2fe;
+  padding: 10px 15px;
+  border-radius: 6px;
+  color: #1e3a8a;
+  font-weight: 500;
+}
+
+
